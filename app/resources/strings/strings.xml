@@ -1,0 +1,10 @@
+<strings>
+    <string id="AppName">KiteJump</string>
+    <string id="ChartJump">Jump height</string>
+    <string id="LabelJump">Jump</string>
+    <string id="LabelMax">Best jump</string>
+    <string id="LabelCount">Jumps</string>
+    <string id="LabelAvg">Average jump</string>
+    <string id="UnitM">m</string>
+    <string id="UnitJumps">jumps</string>
+</strings>

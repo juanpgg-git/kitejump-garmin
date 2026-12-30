@@ -1,0 +1,18 @@
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application entry="KiteJumpApp" id="2fe6cb9c75d94a67984397f81d8fcac7" launcherIcon="@Drawables.LauncherIcon" name="@Strings.AppName" type="watch-app" minApiLevel="3.2.0">
+        <iq:products>
+            <iq:product id="descentg1"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="Sensor"/>
+            <iq:uses-permission id="SensorLogging"/>
+            <iq:uses-permission id="Fit"/>
+            <iq:uses-permission id="FitContributor"/>
+            <iq:uses-permission id="Positioning"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>

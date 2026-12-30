@@ -1,0 +1,18 @@
+# Garmin developer signing key - never commit
+*.der
+*.pem
+developer_key*
+
+# Build output
+bin/
+*.prg
+*.iq
+
+# Simulator and editor files
+.vscode/
+*.log
+
+# Recorded sessions (contain GPS tracks) and private data
+data/
+*.fit
+*.FIT
