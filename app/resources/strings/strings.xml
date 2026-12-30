@@ -1,5 +1,6 @@
 <strings>
     <string id="AppName">KiteJump</string>
+    <string id="Version">0.1.0</string>
     <string id="ChartJump">Jump height</string>
     <string id="LabelJump">Jump</string>
     <string id="LabelMax">Best jump</string>

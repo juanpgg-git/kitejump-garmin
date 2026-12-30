@@ -165,7 +165,7 @@ class KiteJumpView extends WatchUi.View {
     }
 
     function _drawStatus(dc, w, h) {
-        dc.drawText(w * 0.33, h * 0.30, Graphics.FONT_XTINY, "STATUS", Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(w * 0.33, h * 0.30, Graphics.FONT_XTINY, "STATUS v" + WatchUi.loadResource(Rez.Strings.Version), Graphics.TEXT_JUSTIFY_CENTER);
         var sensTxt = !_m.sensorsOk() ? "NO DATA" : (_m.recOn ? "OK" : "OK, NOT REC");
         var gpsTxt = _m.fixOk() ? (_m.speed.format("%.0f") + " km/h") : "NO FIX";
         _row(dc, w, h, 0.40, "Sensors", sensTxt);

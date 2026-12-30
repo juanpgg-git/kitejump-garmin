@@ -6,6 +6,9 @@ Built for the Garmin Descent G1 / G1 Solar (device id `descentg1`), written in M
 > Work in progress. Heights are estimates from hang time (`h = g * T^2 / 8`), not measurements.
 > A jump that travels sideways hangs as long as a high one, so flat jumps read too high.
 
+**Version 0.1.0** (pre-release). The version is shown on the watch Status screen and set in
+`app/resources/strings/strings.xml` (Connect IQ manifests have no version field).
+
 ## Why this exists
 
 I kitesurf with a Garmin Descent G1 Solar. Surfr, the popular kitesurf tracking app, no longer runs its
